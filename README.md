@@ -5,7 +5,6 @@
 Narrative Agents is a multi-agent AI pipeline that helps creative writers maintain consistency in long-form fiction. A team of specialized agents evaluates your story from four perspectives simultaneously: character consistency, world-building rules, narrative logic, and reader clarity.
 
 ---
-```
 
 ### The Agents
 
